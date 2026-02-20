@@ -1,0 +1,535 @@
+body {
+    background-color: rgb(0, 0, 0);
+    
+}
+
+@font-face {
+    font-family: 'handwritting';
+    src: url('assets/jonashandwrittingfont\ .ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+.contenttint{
+    position: absolute;
+    margin-left: 0;
+    width: 1000px;
+    height: 650px;
+    background-color: rgb(216, 216, 216);
+    z-index: 5;
+    pointer-events: none;
+    mix-blend-mode: darken;
+}
+
+.contenttint2{
+    position: absolute;
+    margin-left: 0;
+    width: 1000px;
+    height: 650px;
+    background-color: rgb(61, 120, 169);
+    z-index: 4;
+    pointer-events: none;
+    mix-blend-mode: overlay;
+}
+
+.shelfbig {
+    position: absolute;
+    margin-left: -10px;
+    margin-right: auto;
+    margin-top: -15px;
+    width: 1020px;
+    height: 675px;
+    z-index: 5;
+    animation: frameone 1.5s steps(1) infinite;
+}
+
+.shelfbig2 {
+    position: absolute;
+    margin-left: -10px;
+    margin-right: auto;
+    margin-top: -15px;
+    width: 1020px;
+    height: 675px;
+    z-index: 5;
+    animation: frametwo 1.5s steps(1) infinite;
+}
+
+.shelfsmall {
+    position: absolute;
+    margin-left: -10px;
+    margin-right: auto;
+    margin-top: -15px;
+    width: 1020px;
+    height: 675px;
+    z-index: 5;
+    display: none;
+    animation: frameone 1.5s steps(1) infinite;
+}
+
+.shelfsmall2 {
+    position: absolute;
+    margin-left: -10px;
+    margin-right: auto;
+    margin-top: -15px;
+    width: 1020px;
+    height: 675px;
+    z-index: 5;
+    display: none;
+    animation: frametwo 1.5s steps(1) infinite;
+}
+
+.shelfbig,
+.shelfbig2,
+.shelfsmall,
+.shelfsmall2 {
+    pointer-events: none;
+}
+
+@keyframes frameone {
+    0% {
+      transform: scale(0); 
+    }
+    50% {
+        transform: scale(1);
+    }
+}
+
+@keyframes frametwo {
+    0% {
+      transform: scale(1); 
+    }
+    50% {
+        transform: scale(0);
+    }
+}
+
+.border {
+    position: relative;
+    margin-left: -10px;
+    margin-right: auto;
+    margin-top: -15px;
+    width: 1020px;
+    height: 675px;
+    background-color: rgb(0, 0, 0);
+    z-index: -1;
+}
+
+.container {
+    position: relative;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 50px;
+    width: 1000px;
+    height: 650px;
+    background-color: white;
+}
+
+.navigation {
+    position: absolute;
+    margin-left: auto;
+    margin-right: auto;
+    width: 200px;
+    height: 650px;
+    background-color: rgb(255, 255, 255);
+}
+
+.navigation2 {
+    position: absolute;
+    margin-left: 32px;
+    margin-right: auto;
+    margin-top: 10px;
+    width: 130px;
+    height: 120px;
+    pointer-events: none;
+}
+
+p{
+    text-align: center;
+    font-family: handwritting;
+    text-transform: uppercase; 
+    font-size: 25px;  
+}
+
+h1 {
+    text-align: center;
+    font-family: handwritting;
+    text-transform: uppercase; 
+    font-size: 18px; 
+    color:  rgb(82, 107, 128); 
+}
+
+.portrait {
+    position: absolute;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 220px;
+    width: 200px;
+    height: 200px;
+}
+
+.buttons {
+    position: absolute;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 450px;
+    width: 200px;
+    height: 60px;
+    z-index: 3;
+}
+
+
+.button1 {
+    position: absolute;
+    margin-left: auto;
+    margin-right: auto;
+    width: 100px;
+    height: 60px;
+}
+
+
+.button2 {
+    position: absolute;
+    margin-left: 100px;
+    margin-right: auto;
+    width: 100px;
+    height: 60px;
+}
+
+
+.arrows {
+    position: absolute;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 530px;
+    width: 200px;
+    height: 60px;
+    z-index: 3;
+}
+
+.arrow1 {
+    position: absolute;
+    margin-left: auto;
+    margin-right: auto;
+    width: 100px;
+    height: 60px;
+}
+
+.arrow2 {
+    position: absolute;
+    margin-left: 100px;
+    margin-right: auto;
+    width: 100px;
+    height: 60px;
+}
+
+.button1 img, .button2 img,
+.arrow1 img, .arrow2 img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+}
+
+.buttonimg2, .arrowimg2 {
+    z-index: 2;
+}
+
+.button1:hover .buttonimg2,
+.button2:hover .buttonimg2,
+.arrow1:hover .arrowimg2,
+.arrow2:hover .arrowimg2 {
+    opacity: 0;
+}
+
+
+
+
+.content{
+    display: grid;
+    grid-template-columns: 200px 200px 200px 200px;
+    grid-template-rows: 216.666667px 216.666667px 216.666667px 216.666667px;
+
+
+    position: absolute;
+    margin-left: 200px;
+    width: 800px;
+    height: 650px;
+}
+
+.contentfade{
+    position: absolute;
+    margin-left: 200px;
+    width: 800px;
+    height: 650px;
+    background-color: rgb(255, 255, 255);
+    z-index: 4;
+    pointer-events: none;
+    animation: fadeout 1.5s;
+    opacity: 0;
+}
+
+@keyframes fadeout {
+    0% {
+        opacity: 1;
+    }
+    100% {
+        opacity: 0;
+    }
+}
+
+.shelfimage1,
+.shelfimage2,
+.portraitimage1,
+.portraitimage2,
+.jonasimage {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.portraitimage1{
+    animation: frameone 1.5s steps(1) infinite;
+    z-index: 2;
+}
+
+.portraitimage2{
+    animation: frametwo 1.5s steps(1) infinite;
+    z-index: 2;
+}
+
+.one {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    height: 100%;
+}
+
+.one img.shelfimage1 {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    object-fit: cover;
+    z-index: 1;
+}
+
+.one img.shelfimage2 {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    object-fit: cover;
+    z-index: 2;
+    transition: opacity;
+}
+
+.one:hover img.shelfimage2 {
+    opacity: 0;
+}
+
+.two {
+    background-color: blue;
+}
+
+.three {
+    background-color: red;
+}
+
+.four {
+    background-color: blue;
+}
+
+.five {
+    background-color: blue;
+}
+
+.six {
+    background-color: red;
+}
+
+.seven {
+    background-color: blue;
+}
+
+.eight {
+    background-color: red;
+}
+
+.nine {
+    background-color: red;
+}
+
+.ten {
+    background-color: blue;
+}
+
+.eleven {
+    background-color: red;
+}
+
+.twelve {
+    background-color: blue;
+}
+
+.thirteen {
+    background-color: blue;
+    display: none;
+}
+
+.fourteen {
+    background-color: red;
+    display: none;
+}
+
+.fifteen {
+    background-color: blue;
+    display: none;
+}
+
+.sixteen {
+    background-color: red;
+    display: none;
+}
+
+.seventeen {
+    background-color: red;
+    display: none;
+}
+
+.eighteen {
+    background-color: blue;
+    display: none;
+}
+
+.nineteen {
+    background-color: red;
+    display: none;
+}
+
+.twenty {
+    background-color: blue;
+    display: none;
+}
+
+@media screen and (max-width: 1050px) {
+
+    .border {
+        max-width: 520px;
+        position: relative;
+    }
+
+    .shelfbig {
+        max-width: 520px;
+        position: absolute;
+        display: none;
+    }
+
+    .shelfbig2 {
+        max-width: 520px;
+        position: absolute;
+        display: none;
+    }
+
+    .shelfsmall {
+        max-width: 520px;
+        position: absolute;
+        display: inline;
+    }
+
+    .shelfsmall2 {
+        max-width: 520px;
+        position: absolute;
+        display: inline;
+    }
+
+    .container {
+        max-width: 500px;
+        position: relative;
+    }
+
+    .navigation {
+        max-width: 120px;
+        position: absolute;
+    }
+
+    .navigation2 {
+        max-width: 70px;
+        margin-left: 22px;
+        margin-top: 20px;
+        position: absolute;
+    }
+
+    p{
+        font-size: 20px;
+    }
+
+    h1{
+        font-size: 14px;
+    }
+
+    .portrait {
+        max-width: 120px;
+    }
+
+    .buttons, .arrows {
+        max-width: 120px;
+    }
+
+    .button1, .arrow1 {
+        max-width: 60px;
+    }
+
+    .button2, .arrow2 {
+        max-width: 60px;
+        margin-left: 60px;
+    }
+
+    .content {
+        display: grid;
+        grid-template-columns: 95px 95px 95px 95px;
+        grid-template-rows: 130px 130px 130px 130px 130px;
+
+
+
+        max-width: 380px;
+        position: absolute;
+        margin-left: 120px;
+    }
+
+    .contentfade{
+        max-width: 380px;
+        position: absolute;
+        margin-left: 120px;
+    }
+
+    .thirteen {
+        display: inline;
+    }
+     .fourteen {
+        display: inline;
+    }
+    .fifteen {
+        display: inline;
+    }
+    .sixteen {
+        display: inline;
+    }
+    .seventeen {
+        display: inline;
+    }
+    .eighteen {
+        display: inline;
+    }
+    .nineteen {
+        display: inline;
+    }
+    .twenty {
+        display: inline;
+    }
+
+}
+
